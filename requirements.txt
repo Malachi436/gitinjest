@@ -1,0 +1,13 @@
+# GitInjest - Required Dependencies
+
+# Git operations
+GitPython==3.1.40
+
+# No other external dependencies required!
+# The pipeline uses only Python standard library for everything else:
+# - os, sys, pathlib (file operations)
+# - json (metadata storage)
+# - re (pattern matching)
+# - datetime (timestamps)
+# - urllib.parse (URL parsing)
+# - fnmatch (pattern matching)

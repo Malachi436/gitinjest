@@ -1,0 +1,25 @@
+{
+  "repo_info": {
+    "repo_name": "bullmq",
+    "repo_url": "https://github.com/taskforcesh/bullmq",
+    "branch": "master"
+  },
+  "processing_stats": {
+    "total_files_processed": 333,
+    "total_chunks_created": 6685,
+    "successful_chunks": 6685,
+    "failed_chunks": 0,
+    "scan_stats": {
+      "total_scanned": 540,
+      "total_ignored": 207,
+      "total_too_large": 0,
+      "total_relevant": 333,
+      "ignored_dirs": 4
+    }
+  },
+  "output_structure": {
+    "chunks_directory": "gitinjest_output\\bullmq\\chunks",
+    "metadata_directory": "gitinjest_output\\bullmq\\metadata"
+  },
+  "processed_at": "2025-11-14T19:52:01.924300"
+}
